@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Set-Location 'F:\\\\praditya-aldi-syahputra\\\\roblox-game-dev\\\\playground'; npm run build 2>&1\")"
+    ]
+  }
+}

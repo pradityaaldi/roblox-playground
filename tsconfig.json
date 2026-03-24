@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"allowSyntheticDefaultImports": true,
+		"downlevelIteration": true,
+		"jsx": "react",
+		"jsxFactory": "React.createElement",
+		"jsxFragmentFactory": "React.Fragment",
+		"module": "commonjs",
+		"moduleDetection": "force",
+		"moduleResolution": "node",
+		"noLib": true,
+		"resolveJsonModule": true,
+		"rootDir": "src",
+		"outDir": "out",
+		"strict": true,
+		"target": "ESNext",
+		"typeRoots": ["node_modules/@rbxts"],
+		"types": ["types"]
+	},
+	"include": ["src"]
+}
